@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ShortsGuard</string>
+    <string name="accessibility_description">ShortsGuard looks at the screen only to recognise YouTube Shorts, Instagram Reels and other short-video screens. It counts your time there and sends you back once your daily limit is reached. Nothing is recorded, stored or sent anywhere.</string>
+</resources>
